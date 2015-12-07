@@ -3,11 +3,11 @@
 Rainmeter plugin to send and receive data via serial communication (RS232).
 Warning: Plugin is in Alpha stage, expect errors.
 
-### Working:
+### Works:
 * Sending data on skin refresh
 * Sending data on button press
 * Receiving data
 * Update measure and meter in the case of data is received
 
-### Not work
+### Does not work:
 * Open multiple connections on different COM ports
