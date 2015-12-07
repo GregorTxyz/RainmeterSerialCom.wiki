@@ -1,4 +1,4 @@
-# Welcome to the RainmeterSerialCom wiki!
+# Welcome to the Rainmeter Serial Comunication plugin wiki!
 
 Rainmeter plugin to send and receive data via serial communication (RS232).
 Warning: Plugin is in Alpha stage, expect errors.
