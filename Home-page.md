@@ -16,4 +16,3 @@ Warning: Plugin is in Beta stage, some errors can happen.
 ### Example:
 * Simple thermometer with Arduino Nano v3.0 and DHT22.
 * Toggle led on Arduino Nano (Pin D13).
-  (Examples contains rainmeter skin, arduino nano source code and arduino nano compiled code)
